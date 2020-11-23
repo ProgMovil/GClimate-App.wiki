@@ -8,3 +8,9 @@ Información detallada sobre las condiciones meteorológicas, hora del amanecer,
 ### Funcionamiento de la app
 
 ![Funcionamiento de al app](https://github.com/ProgMovil/WeatherApp/blob/Develop/icons/Funcionamiento%20de%20la%20app.png)
+
+### Tecnologías Utilizadas
+* React native
+* Expo
+* NativeBase
+* Axios
