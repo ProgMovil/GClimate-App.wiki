@@ -4,4 +4,4 @@ GClimate te provee las actualizaciones más recientes sobre las condiciones clim
 
 Información detallada sobre las condiciones meteorológicas, hora del amanecer, hora del atardecer, índice UV y el pronóstico del tiempo a corto plazo (24 horas). Esto y más lo encontrarás en GClimate.
 
-Funcionamiento de la app aquí. [[https://flic.kr/p/2k9yhwW]]
+Funcionamiento de la app aquí: [[https://flic.kr/p/2k9yhwW]]
