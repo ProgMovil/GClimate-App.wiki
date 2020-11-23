@@ -7,4 +7,4 @@ Información detallada sobre las condiciones meteorológicas, hora del amanecer,
 
 [[https://pixabay.com/images/id-4456845/]]
 
-![asd](https://www.freepik.es/foto-gratis/bonitos-paquetes-navidad-mesa-blanca_10916962.htm)
+!(https://www.freepik.es/foto-gratis/bonitos-paquetes-navidad-mesa-blanca_10916962.htm)
