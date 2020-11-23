@@ -5,6 +5,6 @@ GClimate te provee las actualizaciones más recientes sobre las condiciones clim
 
 Información detallada sobre las condiciones meteorológicas, hora del amanecer, hora del atardecer, índice UV y el pronóstico del tiempo a corto plazo (24 horas). Esto y más lo encontrarás en GClimate.
 
-[[https://pixabay.com/images/id-4456845/|alt=sx]]
+[[https://pixabay.com/images/id-4456845/]]
 
 ![asd](https://www.freepik.es/foto-gratis/bonitos-paquetes-navidad-mesa-blanca_10916962.htm)
