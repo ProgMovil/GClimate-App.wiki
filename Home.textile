@@ -1,4 +1,0 @@
-¡Bienvenido a la Wiki de WeatherApp!
-
-Código de una aplicación de clima llamada G-Climate.
-Creada por Jefferson López y Wilsson Interiano.
