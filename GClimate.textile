@@ -8,5 +8,5 @@ Funcionamiento de la app aquí: [[https://flic.kr/p/2k9yhwW]]
 
 image:{{https://flic.kr/p/2k9yhwW}}
 
-!https://flic.kr/p/2k9yhwW!
+!https://flic.kr/p/2k9yhwW!:https://flic.kr/
 
