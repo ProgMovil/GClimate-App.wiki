@@ -1,3 +1,5 @@
+![Icono de la app](https://github.com/ProgMovil/WeatherApp/blob/Develop/icons/clima.png)
+
 ### Descripción
 ¡Obtener tu pronóstico del clima nunca fue más fácil!
 
